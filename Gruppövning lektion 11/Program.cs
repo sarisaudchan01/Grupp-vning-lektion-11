@@ -40,6 +40,18 @@
         static void VisaInventarie()
         {
             // TODO: Implementera metod för att visa inventarie
+            if (inventory.Count == 0)
+            {
+                Console.WriteLine("Inventarien är tom.");
+                return;
+            }
+
+            Console.WriteLine("Inventarie:");
+            foreach (var produkt in inventory)
+            {
+                Console.WriteLine("- " + produkt);
+            }
+            
         }
     }
 }
