@@ -40,6 +40,7 @@
         static void VisaInventarie()
         {
             // TODO: Implementera metod för att visa inventarie
+
             if (inventory.Count == 0)
             {
                 Console.WriteLine("Inventarien är tom.");
