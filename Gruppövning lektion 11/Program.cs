@@ -35,7 +35,16 @@
         }
         static void LäggTillProdukt()
         {
-            // TODO: Implementera metod för att lägga till produkt
+        // TODO: Implementera metod för att lägga till produkt
+        Redo:
+            Console.Write("Lägg till produkt: ");
+            string? produktinlägg = Console.ReadLine();
+            if (string.IsNullOrEmpty(produktinlägg))
+            {
+                goto Redo; 
+            }
+
+            inventory.Add(produktinlägg);
         }
         static void VisaInventarie()
         {
