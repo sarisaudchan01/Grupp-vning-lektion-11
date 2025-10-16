@@ -41,7 +41,7 @@
             string? produktinlägg = Console.ReadLine();
             if (string.IsNullOrEmpty(produktinlägg))
             {
-                goto Redo;
+                goto Redo; 
             }
 
             inventory.Add(produktinlägg);
